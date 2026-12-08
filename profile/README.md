@@ -122,7 +122,7 @@ See [current and past project contributors](../CONTRIBUTORS.md).
 
 ## Contributing
 
-See the [contributing guidelines](./CONTRIBUTING.md).
+See the [contributing guidelines](../CONTRIBUTING.md).
 
 ## History and Community Origins
 
