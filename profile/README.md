@@ -128,7 +128,9 @@ See the [contributing guidelines](./CONTRIBUTING.md).
 
 Read a more detailed [history of the project](../HISTORY.md) and how it evolved.
 
-## Documents
+## Documents & Slides
+
+* [Official slidedeck](https://doi.org/10.5281/zenodo.22674065)
 
 ### Current working documents
 
