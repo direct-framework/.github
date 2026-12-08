@@ -20,21 +20,20 @@ We welcome contributions from individuals, institutions, training providers, and
 
 ## How to Contribute
 
-The easiest way to get started is to file an issue to tell us about an error. This is a good way to
+The easiest way to get started is to file an issue to tell us about a problem. This is a good way to
 introduce yourself and to meet some of our community members.
 
-1. If you do not have a [GitHub][github] account, you can [send us comments by
-   email][contact]. However, we will be able to respond more quickly if you use
+1. If you do not have a [GitHub][github] account, you can [send us comments by email][contact]. However, we will be able to respond more quickly if you use
    one of the other methods described below.
 
-2. If you have a [GitHub][github] account, or are willing to [create
-   one][github-join], but do not know how to use Git, you can report problems
-   or suggest improvements by [creating an issue][issues]. This allows us to
-   assign the item to someone and to respond to it in a threaded discussion.
+2. If you have a [GitHub][github] account, or are willing to [create one][github-join], but do not know how to use Git, you can report problems
+   or suggest improvements by [creating an issue][issues]. This allows us to assign the item to someone and to respond to it in a threaded discussion.
 
-3. If you are comfortable with Git, and would like to add or change content,
-   you can submit a pull request (PR).
+3. If you are comfortable with Git, and would like to add or change content, you can start by:
 
+   - Commenting on an existing issue and requesting to be assigned to it (then waiting for approval before doing any work).
+   - Opening an issue about something and waiting for approval to do the work.
+   - Contacting us on [#direct-framework channel][slack] within the UKRSE Society Slack or via [email][contact] to discuss any planned work. 
 
 [contact]: mailto:direct-framework@googlegroups.com
 [github]: https://github.com
@@ -42,3 +41,4 @@ introduce yourself and to meet some of our community members.
 [github-join]: https://github.com/join
 [how-contribute]: https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-github
 [issues]: https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/creating-an-issue
+[slack]: https://ukrse.slack.com/archives/C05CY0YFWEL
